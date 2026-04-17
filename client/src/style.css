@@ -8,7 +8,7 @@ body {
   position: absolute;
   top: 20px;
   left: 20px;
-  width: 390px;
+  width: 420px;
   padding: 16px;
   background: rgba(0, 0, 0, 0.8);
   color: white;
@@ -27,12 +27,6 @@ body {
   line-height: 1.4;
 }
 
-.info-block {
-  margin-bottom: 12px;
-  line-height: 1.5;
-}
-
-.control-row,
 .slider-row {
   display: flex;
   align-items: center;
@@ -40,13 +34,8 @@ body {
   margin-bottom: 10px;
 }
 
-.control-row label,
 .slider-row label {
   width: 60px;
-}
-
-.control-row select {
-  flex: 1;
 }
 
 .slider-row input[type='range'] {
@@ -78,4 +67,8 @@ body {
   font-size: 14px;
   line-height: 1.5;
   color: #d8d8d8;
+}
+
+code {
+  color: #9fe6ff;
 }
