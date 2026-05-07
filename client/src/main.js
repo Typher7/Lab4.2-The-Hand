@@ -276,8 +276,39 @@ function buildUI() {
     const buttonRow = document.createElement('div');
     buttonRow.className = 'button-row';
 
+<<<<<<< HEAD
     const openBtn = document.createElement('button');
     openBtn.textContent = 'Close Hand';
+=======
+
+
+    const closeBtn = document.createElement('button');
+
+    closeBtn.textContent = 'Close Hand';
+
+    closeBtn.onclick = () => {
+
+        setFingerValue('thumb', 90);
+
+        setFingerValue('index', 90);
+
+        setFingerValue('middle', 90);
+
+        setFingerValue('ring', 90);
+
+        setFingerValue('pinky', 90);
+
+        syncAll();
+
+    };
+
+
+
+    const openBtn = document.createElement('button');
+
+    openBtn.textContent = 'Open Hand';
+
+>>>>>>> 60f03575d1223f3999cfda7ba624381dc4c4f351
     openBtn.onclick = () => {
         setFingerValue('thumb', 0);
         setFingerValue('index', 0);
@@ -287,6 +318,7 @@ function buildUI() {
         syncAll();
     };
 
+<<<<<<< HEAD
     const closeBtn = document.createElement('button');
     closeBtn.textContent = 'Open Hand';
     closeBtn.onclick = () => {
@@ -297,15 +329,28 @@ function buildUI() {
         setFingerValue('pinky', 45);
         syncAll();
     };
+=======
+
+>>>>>>> 60f03575d1223f3999cfda7ba624381dc4c4f351
 
     const pointBtn = document.createElement('button');
     pointBtn.textContent = 'Point';
     pointBtn.onclick = () => {
         setFingerValue('thumb', 20);
         setFingerValue('index', 0);
+<<<<<<< HEAD
         setFingerValue('middle', 45);
         setFingerValue('ring', 45);
         setFingerValue('pinky', 45);
+=======
+
+        setFingerValue('middle', 90);
+
+        setFingerValue('ring', 90);
+
+        setFingerValue('pinky', 90);
+
+>>>>>>> 60f03575d1223f3999cfda7ba624381dc4c4f351
         syncAll();
     };
 
